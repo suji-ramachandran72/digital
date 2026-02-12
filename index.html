@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CoursePro</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="header">
+  <h1>CoursePro</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#subjects">Subjects</a>
+    <a href="#blog">Blog</a>
+    <a href="#features">Features</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- ================= HERO / HOME ================= -->
+<section id="home" class="hero">
+  <div class="hero-content">
+    <h2>Learn Smarter, Not Harder </h2>
+    <p>Free notes, courses & exam resources for students</p>
+    <button>Explore Courses</button>
+  </div>
+</section>
+
+<!-- ================= SUBJECT SEARCH ================= -->
+<section id="subjects" class="subjects">
+  <h2>Available Courses</h2>
+  <input type="text" id="search" placeholder="Search your subject..." onkeyup="searchCourse()">
+
+  <div class="course-container">
+    <div class="course">Computer Networks</div>
+    <div class="course">Operating Systems</div>
+    <div class="course">AI & Machine Learning</div>
+    <div class="course">Data Structures</div>
+    <div class="course">DBMS</div>
+    <div class="course">Software Engineering</div>
+    <div class="course">Web Technology</div>
+    <div class="course">Python Programming</div>
+  </div>
+</section>
+
+<!-- ================= BLOG ================= -->
+<section id="blog" class="blog">
+  <h2>Student Blog Corner</h2>
+  <p class="blog-subtitle">Learn why our online courses help students succeed</p>
+
+  <div class="blog-container">
+    <div class="blog-card">
+      <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d" alt="">
+      <h3>Why AI & ML Skills Are a Must</h3>
+      <p>Build strong technical skills with real-world learning.</p>
+      <button>Explore AI Course</button>
+    </div>
+
+    <div class="blog-card">
+      <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2" alt="">
+      <h3>Top 5 Courses for CSE</h3>
+      <p>Courses that boost your career growth.</p>
+      <button>View All Courses</button>
+    </div>
+
+    <div class="blog-card">
+      <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" alt="">
+      <h3>Crack Exams Faster</h3>
+      <p>Smart learning with expert guidance.</p>
+      <button>Start Learning</button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FEATURES ================= -->
+<section id="features">
+  <h2>App Features</h2>
+
+  <div class="features">
+    <div class="card">
+      <h3>Course Management</h3>
+      <p>Create, update, and organize courses easily.</p>
+       <p>Admin can add, edit, and delete courses easily.</p>
+        
+     
+    </div>
+    <div class="card">
+      <h3>Student Enrollment</h3>
+      <p>Track registrations and progress in real time.</p>
+      <p>Students can register and enroll in available courses.</p>
+  </div>
+        
+    <div class="card">
+      <h3>Content Upload</h3>
+      <p>Upload videos, PDFs, and assignments securely.</p>
+        <p>Enables centralized access to learning resources.</p>
+        
+    </div>
+    <div class="card">
+      <h3>Reports & Analytics</h3>
+      <p>Monitor performance with dashboards.</p>
+      <p>Admin can add, edit, and delete courses easily.</p>
+        
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="contact">
+  <h2>Contact Us</h2>
+  <form>
+    <input type="text" placeholder="Your Name">
+    <input type="email" placeholder="Your Email">
+    <textarea placeholder="Your Message"></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <p>© 2026 CoursePro | Made for Students ❤️</p>
+</footer>
+
+<!-- SEARCH SCRIPT -->
+<script>
+function searchCourse() {
+  let input = document.getElementById("search").value.toLowerCase();
+  let courses = document.getElementsByClassName("course");
+
+  for (let i = 0; i < courses.length; i++) {
+    let text = courses[i].innerText.toLowerCase();
+    courses[i].style.display = text.includes(input) ? "block" : "none";
+  }
+}
+</script>
+
+</body>
+</html>
